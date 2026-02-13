@@ -96,7 +96,7 @@ Compared sessions and engagement rate over time using line plots.
 
 1. Clone the repository:
 
-   git clone https://github.com/your-username/your-repo-name.git
+   git clone https://github.com/vaibhavchandrasati6-lab/Website-analysis-EDA.git
 
 2. Install required libraries:
 
